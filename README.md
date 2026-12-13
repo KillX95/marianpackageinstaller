@@ -7,3 +7,5 @@ $ chmod +x /usr/local/bin/mpi<br>
 $ cd ..<br>
 $ sudo rm -r mpi<br>
 <br>
+===== Uninstall ======<br>
+sudo rm /usr/local/bin/mpi
