@@ -1,8 +1,9 @@
 $ git clone https://github.com/killx95/marianpackageinstaller.git mpi <br>
-$ cd mpi
-$ sudo mv mpi /usr/local/bin/mpi
-$ chmod +x /usr/local/bin/mpi
-
-====== Cleaning ======
-$ cd ..
-$ sudo rm -r mpi
+$ cd mpi<br>
+$ sudo mv mpi /usr/local/bin/mpi<br>
+$ chmod +x /usr/local/bin/mpi<br>
+<br>
+====== Cleaning ======<br>
+$ cd ..<br>
+$ sudo rm -r mpi<br>
+<br>
